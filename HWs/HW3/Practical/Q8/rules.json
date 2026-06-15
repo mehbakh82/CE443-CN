@@ -1,0 +1,7 @@
+[
+    {"src_ip": "192.168.1.1", "dst_ip": "*", "port": "80", "protocol": "TCP", "action": "block"},
+    {"src_ip": "*", "dst_ip": "10.0.0.5", "port": "*", "protocol": "UDP", "action": "allow"},
+    {"src_ip": "*", "dst_ip": "*", "port": "22", "protocol": "TCP", "action": "block"},
+    {"src_ip": "10.0.0.1", "dst_ip": "10.0.0.2", "port": "443", "protocol": "TCP", "action": "allow"},
+    {"src_ip": "*", "dst_ip": "*", "port": "*", "protocol": "*", "action": "block"}
+]
